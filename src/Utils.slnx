@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Utils.Core/Utils.Core.csproj" Id="d271c289-32e8-4278-ab2b-dcd08b830a14" />
+  <Project Path="Utils.Wpf/Utils.Wpf.csproj" Id="6e1228a2-b159-4db6-86e5-b532d9cde2e4" />
+</Solution>
