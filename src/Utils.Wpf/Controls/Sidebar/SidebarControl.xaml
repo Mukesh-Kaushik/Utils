@@ -1,0 +1,13 @@
+<rxUi:ReactiveUserControl
+    x:Class="Utils.Wpf.Controls.Sidebar.SidebarControlView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:Utils.Wpf.Controls.Sidebar"
+    xmlns:rxUi="http://reactiveui.net"
+    x:TypeArguments="local:SidebarControlViewModel">
+    <!--  xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"  -->
+
+    <ItemsControl x:Name="_itemsControl" />
+
+
+</rxUi:ReactiveUserControl>

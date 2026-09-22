@@ -9,6 +9,12 @@
 
   <ItemGroup>
     <PackageReference Include="ClosedXML" Version="0.105.0" />
+    <PackageReference Include="ReactiveUI" Version="22.3.1" />
+    <PackageReference Include="ReactiveUI.WPF" Version="22.3.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Controls\Sidebar\" />
   </ItemGroup>
 
 </Project>
